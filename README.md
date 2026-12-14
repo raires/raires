@@ -39,10 +39,11 @@ I’m especially interested in building systems and tools that improve clarity, 
 
 ## Along the Way
 
-A few public repositories from earlier years, kept archived as a record of the work at the time:
+A few public repositories from earlier years, kept as a record of the work at the time:
 
 - **2017 · ASP.NET MVC / C#**: [C-Image-resizer](https://github.com/raires/C-Image-resizer), [MVCWithMongo](https://github.com/raires/MVCWithMongo), [ResourceSetToJavaScript](https://github.com/raires/ResourceSetToJavaScript), [CallMethodCSharpByAjaxSJON](https://github.com/raires/CallMethodCSharpByAjaxSJON)
 - **2022 · SQL Server / .NET 6**: [SQL-Server-Useful-Scripts](https://github.com/raires/SQL-Server-Useful-Scripts), [CSharpDependencyInjectionExample](https://github.com/raires/CSharpDependencyInjectionExample)
+- **2025 · AI-assisted development**: [Cursor-Rules-Example](https://github.com/raires/Cursor-Rules-Example), [Cursor-NodeJS-MCP-Server-CommandExecutor](https://github.com/raires/Cursor-NodeJS-MCP-Server-CommandExecutor)
 ## Connect
 
 - [Website](https://r4ires.com)
